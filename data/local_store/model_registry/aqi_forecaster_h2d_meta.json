@@ -1,11 +1,11 @@
 {
-  "version": "20261225T094129Z",
+  "version": "20261226T091509Z",
   "horizon_days": 2,
-  "model_type": "ridge",
+  "model_type": "xgboost",
   "metrics": {
-    "rmse": 40.488665269970085,
-    "mae": 27.819785192717376,
-    "r2": 0.7434961233038224
+    "rmse": 41.233403309163414,
+    "mae": 27.5943111551219,
+    "r2": 0.7274116742534499
   },
   "feature_columns": [
     "us_aqi_mean",
@@ -48,5 +48,5 @@
     "us_aqi_mean_rollstd_3d",
     "us_aqi_mean_rollstd_7d"
   ],
-  "trained_at": "20261225T094129Z"
+  "trained_at": "20261226T091509Z"
 }
